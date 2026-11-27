@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# Local outputs
+*_web3bio.csv
+!sample/*.csv
+.DS_Store
